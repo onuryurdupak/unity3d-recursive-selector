@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using UnityEngine;
 using UnityEditor;
 using System;
@@ -153,3 +154,4 @@ Check for compile errors and missing namespace input.");
         }
     }
 }
+#endif

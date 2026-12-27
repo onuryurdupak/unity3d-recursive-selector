@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using UnityEngine;
 
 namespace WF.RecursiveSelector
@@ -52,3 +53,4 @@ namespace WF.RecursiveSelector
         }
     }
 }
+#endif
